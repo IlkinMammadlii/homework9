@@ -1,0 +1,7 @@
+{
+    "accuracy": 0.930625,
+    "precision_macro": 0.9347484240451279,
+    "recall_macro": 0.930625,
+    "f1_macro": 0.929366931175891,
+    "roc_auc_ovr_macro": 0.9871583333333332
+}

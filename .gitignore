@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual env
+.venv/
+venv/
+
+
+
+# Model weights
+*.pt
+*.pth
+
+# Optional large outputs
+outputs/models/**/best_model.pt
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
